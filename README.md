@@ -13,7 +13,7 @@
     <a href="https://ktalons.github.io" target="_blank" rel="noopener noreferrer">
       <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Website-222222?logo=githubpages&logoColor=white" />
     </a>
-    <a href="mailto:ktalons@proton.com">
+    <a href="mailto:ktalons@pm.me">
       <img alt="Email" src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" />
     </a>
   </p>
